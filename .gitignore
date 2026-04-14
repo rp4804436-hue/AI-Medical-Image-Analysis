@@ -1,0 +1,5 @@
+medenv/
+venv/
+data/
+__pycache__/
+models/*.h5
